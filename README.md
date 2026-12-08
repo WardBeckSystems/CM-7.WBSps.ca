@@ -1,0 +1,12 @@
+# CM-7.WBSps.ca
+
+**CM-7 ASSAY**, a Computer Module (software only) of the Ward-Beck XTM's SCANALYZERS rack, 2 units wide: the crest factor: the spectral centroid (a log frequency line), the flatness (red, tonal … noise) and the crest factor (a bar), the Scanalyzer's song assay.
+
+## Layout
+
+| | |
+|---|---|
+| `web/CM-7.ts` | the module's face and its drawing, mounted in [Scanalyzers.WBSps.ca](https://github.com/WardBeckSystems/Scanalyzers.WBSps.ca) as `CM-7.WBSps.ca/`; it draws from that rack's shared engine (`Scanalyzers.WBSps.ca/web/`), which the rack's view runs once for all its modules |
+
+Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
+Copyright (c) 2016 Tony Kuzub. All rights reserved.
