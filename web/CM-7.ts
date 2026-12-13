@@ -1,10 +1,13 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
-/** CM-7 ASSAY: the spectral centroid, the flatness and the crest factor */
+/**
+ * CM-7 ASSAY: the spectral centroid, the flatness and the crest factor over time.
+ *
+ * Why: one module, one repo (CM = Computer Module, software only). Used by: Scanalyzers.WBSps.ca/web/index.ts (the rack), where this repo is mounted as `CM-7.WBSps.ca/`.
+ */
 import { F_LO, type Win } from '../../web/engine';
 import { Z, clamp, LABEL, fx, type G } from '../../web/kit';
 
-/** CM-7: the song assay over time (newest at the top): the spectral centroid as a line on the log frequency scale,
- *  the flatness (tonal … noise) red, the crest factor as a bar from the left */
+/** Draws the song assay over time (the newest at the top): the spectral centroid as a line on the log frequency scale, the flatness (tonal … noise) in red, the crest factor as a bar from the left. Why: the history of CM-7. */
 export function drawAssay(g: G, rows: Win[]): void {
   const { ctx, w, h } = g;
   const top = 12;
@@ -31,5 +34,5 @@ export function drawAssay(g: G, rows: Win[]): void {
     ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.stroke();
   };
   line((r) => clamp(fx(Math.max(F_LO, r.centroid)), 0, 1), g.mark);
-  line((r) => clamp(Math.sqrt(r.flatness), 0, 1), g.red); // √: music sits low on the flatness
+  line((r) => clamp(Math.sqrt(r.flatness), 0, 1), g.red); // The square root: music has a low flatness.
 }
