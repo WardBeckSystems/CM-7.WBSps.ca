@@ -15,7 +15,7 @@
         "SET sound to play into the meters.",
         "WATCH the plain line: right is brighter.",
         "WATCH the red line: right is more noise.",
-        "WATCH CF: a high number is spiky sound."
+        "WATCH the screen: a high number is spiky."
       ]
     }
   ]

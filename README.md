@@ -12,7 +12,7 @@ To reuse it: the drawing is a plain function over a list of analysed windows. Th
 
 | Control | What it does |
 |---|---|
-| Screen | the crest factor (CF) in dB: the peak over the mean level |
+| Screen | the crest factor (CF) in dB: the peak over the mean level; NO INPUT when no sound comes |
 | Plain line | CENTROID: how bright the sound is, on a log frequency line |
 | Red line | FLAT: left a tone, right noise |
 | Bar | the crest factor over time |
