@@ -39,7 +39,7 @@ Hold the model number CM-7 for 0.6 s: the board opens.
 <!-- made:use -->
 Open the XTM at [#scanalyzers-2](https://xtm.wbsps.ca/#scanalyzers-2).
 
-1. SET sound to play into the meters.
+1. PUSH input key 1 to 4, with sound.
 2. WATCH the plain line: right is brighter.
 3. WATCH the red line: right is more noise.
 4. WATCH the screen: a high number is spiky.

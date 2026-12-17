@@ -12,7 +12,7 @@
       "meter": "page",
       "io": { "in": "audio", "out": "none" },
       "guide": [
-        "SET sound to play into the meters.",
+        "PUSH input key 1 to 4, with sound.",
         "WATCH the plain line: right is brighter.",
         "WATCH the red line: right is more noise.",
         "WATCH the screen: a high number is spiky."
