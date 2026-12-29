@@ -2,7 +2,7 @@
 /**
  * CM-7 ASSAY: the spectral centroid, the flatness and the crest factor over time.
  *
- * Why: one module, one repository (CM = Code Module, software only). Used by: Scanalyzers.WBSps.ca/web/index.ts (the rack), where this repository is mounted as `CM-7.WBSps.ca/`.
+ * Why: one module, one repository (CM = Code Module, software only). Used by: SUB MODULE - Scanalyzers.WBSps.ca/web/index.ts (the rack), where this repository is mounted as `SUB MODULE - CM-7.WBSps.ca/`.
  */
 import { LOWEST_FREQUENCY, type AnalysisWindow } from '../../web/engine';
 import { zoom, clamp, LABEL, frequencyPosition, type Surface } from '../../web/kit';
