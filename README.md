@@ -14,6 +14,55 @@ It works only while it is on the screen.
 To reuse it: the drawing is a plain function over a list of analysed windows. The analysis (`ScanEngine`) is in
 [Scanalyzers.WBSps.ca](https://github.com/WardBeckSystems/CM-1-Scanalyzers.WBSps.ca) (`web/engine.ts`), so take that repo with its modules.
 
+## Manual
+
+<!-- made:manual -->
+The same manual is in the console: put the pointer on the module and press **?**.
+
+### CM-7 Assay
+
+#### What it is for
+
+The CM-7 shows three numbers of a sound over time: how bright, how noisy and how peaky it is. Use it to compare recordings or to find the place where the character changes.
+
+#### How it works
+
+The page calculates the values from the metered sound each 0.1 s. The plain line is the centre of the spectrum: more to the right is brighter. The red line is the flatness: more to the right is more noise. The bar is the crest, the peak level above the average level.
+
+#### On the face
+
+| No. | Control | What it does |
+|---|---|---|
+| 1 | **Crest screen** | Shows CF (crest factor) in dB, or NO INPUT. A low number is dense sound, and a high number has strong peaks. |
+| 2 | **Assay window** | Shows CENTROID with marks at 100, 1k and 10k Hz, FLAT in red, and the crest as a bar. The full width of the bar is 24 dB. The newest sound is at the top. Turn the wheel, or move one finger, to go back up to five minutes. Hold Ctrl and turn the wheel to zoom. A double-click goes back to now. |
+
+#### How to see how much a programme is compressed
+
+1. Hold the key of INPUT 1 to open the list of inputs.
+2. Pick the source that you want to see.
+3. Play a loud part of the programme.
+4. Read the Crest screen.
+5. Play the same part of an original recording and compare.
+
+**Result:** The version with the lower number has less difference between its peaks and its average.
+
+#### How to find the place where a recording changes
+
+1. Play the recording from start to end.
+2. Hold Ctrl and turn the wheel on the Assay window to see more time.
+3. Look for a step in the plain line or in the red line.
+
+**Result:** A step shows the moment when the sound became brighter, darker or more noisy.
+
+#### If something is wrong
+
+| What you see or hear | Why | What to do |
+|---|---|---|
+| The window stays empty. | No input of the console is selected. | Hold the key of INPUT 1, pick a source and play it. |
+| The screen does not react to a quiet sound. | The module takes a sound below about −50 dBFS as silence. | Turn the source up at its fader or its own output. |
+| The lines do not move, but sound plays. | The window shows the past. | Double-click the Assay window. |
+<!-- /made:manual -->
+
 ## Front
 
 <!-- made:front -->

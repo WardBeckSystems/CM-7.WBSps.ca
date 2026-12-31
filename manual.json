@@ -1,0 +1,65 @@
+{
+  "modules": [
+    {
+      "model": "CM-7",
+      "name": "Assay",
+      "purpose": "The CM-7 shows three numbers of a sound over time: how bright, how noisy and how peaky it is. Use it to compare recordings or to find the place where the character changes.",
+      "works": "The page calculates the values from the metered sound each 0.1 s. The plain line is the centre of the spectrum: more to the right is brighter. The red line is the flatness: more to the right is more noise. The bar is the crest, the peak level above the average level.",
+      "controls": [
+        {
+          "name": "Crest screen",
+          "does": "Shows CF (crest factor) in dB, or NO INPUT. A low number is dense sound, and a high number has strong peaks.",
+          "match": [
+            ".sz-screen"
+          ]
+        },
+        {
+          "name": "Assay window",
+          "does": "Shows CENTROID with marks at 100, 1k and 10k Hz, FLAT in red, and the crest as a bar. The full width of the bar is 24 dB. The newest sound is at the top. Turn the wheel, or move one finger, to go back up to five minutes. Hold Ctrl and turn the wheel to zoom. A double-click goes back to now.",
+          "match": [
+            "[data-sz-hist=\"assay\"]"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "title": "see how much a programme is compressed",
+          "steps": [
+            "Hold the key of INPUT 1 to open the list of inputs.",
+            "Pick the source that you want to see.",
+            "Play a loud part of the programme.",
+            "Read the Crest screen.",
+            "Play the same part of an original recording and compare."
+          ],
+          "result": "The version with the lower number has less difference between its peaks and its average."
+        },
+        {
+          "title": "find the place where a recording changes",
+          "steps": [
+            "Play the recording from start to end.",
+            "Hold Ctrl and turn the wheel on the Assay window to see more time.",
+            "Look for a step in the plain line or in the red line."
+          ],
+          "result": "A step shows the moment when the sound became brighter, darker or more noisy."
+        }
+      ],
+      "faults": [
+        {
+          "sign": "The window stays empty.",
+          "cause": "No input of the console is selected.",
+          "remedy": "Hold the key of INPUT 1, pick a source and play it."
+        },
+        {
+          "sign": "The screen does not react to a quiet sound.",
+          "cause": "The module takes a sound below about −50 dBFS as silence.",
+          "remedy": "Turn the source up at its fader or its own output."
+        },
+        {
+          "sign": "The lines do not move, but sound plays.",
+          "cause": "The window shows the past.",
+          "remedy": "Double-click the Assay window."
+        }
+      ]
+    }
+  ]
+}
